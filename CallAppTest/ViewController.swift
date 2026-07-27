@@ -9,8 +9,8 @@ import UIKit
 
 class ViewController: UIViewController {
 
-    var a = 45
     override func viewDidLoad() {
         super.viewDidLoad()
+        view.backgroundColor = .red
     }
 }
