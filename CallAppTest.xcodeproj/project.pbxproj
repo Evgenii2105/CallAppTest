@@ -6,8 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D22642EE3017CE5A0089F994 /* CallDirectoryHandler.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D22642E73017CE5A0089F994 /* CallDirectoryHandler.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D22642EC3017CE5A0089F994 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D226425D3017CA9D0089F994 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D22642E63017CE5A0089F994;
+			remoteInfo = CallDirectoryHandler;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D22642F33017CE5A0089F994 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D22642EE3017CE5A0089F994 /* CallDirectoryHandler.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		D22642653017CA9E0089F994 /* CallAppTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CallAppTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D22642E73017CE5A0089F994 /* CallDirectoryHandler.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CallDirectoryHandler.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -17,6 +46,13 @@
 				Info.plist,
 			);
 			target = D22642643017CA9D0089F994 /* CallAppTest */;
+		};
+		D22642F23017CE5A0089F994 /* Exceptions for "CallDirectoryHandler" folder in "CallDirectoryHandler" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D22642E63017CE5A0089F994 /* CallDirectoryHandler */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -29,10 +65,25 @@
 			path = CallAppTest;
 			sourceTree = "<group>";
 		};
+		D22642E83017CE5A0089F994 /* CallDirectoryHandler */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D22642F23017CE5A0089F994 /* Exceptions for "CallDirectoryHandler" folder in "CallDirectoryHandler" target */,
+			);
+			path = CallDirectoryHandler;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		D22642623017CA9D0089F994 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D22642E43017CE5A0089F994 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -46,6 +97,7 @@
 			isa = PBXGroup;
 			children = (
 				D22642673017CA9E0089F994 /* CallAppTest */,
+				D22642E83017CE5A0089F994 /* CallDirectoryHandler */,
 				D22642663017CA9E0089F994 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,6 +106,7 @@
 			isa = PBXGroup;
 			children = (
 				D22642653017CA9E0089F994 /* CallAppTest.app */,
+				D22642E73017CE5A0089F994 /* CallDirectoryHandler.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -68,10 +121,12 @@
 				D22642613017CA9D0089F994 /* Sources */,
 				D22642623017CA9D0089F994 /* Frameworks */,
 				D22642633017CA9D0089F994 /* Resources */,
+				D22642F33017CE5A0089F994 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				D22642ED3017CE5A0089F994 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				D22642673017CA9E0089F994 /* CallAppTest */,
@@ -82,6 +137,28 @@
 			productName = CallAppTest;
 			productReference = D22642653017CA9E0089F994 /* CallAppTest.app */;
 			productType = "com.apple.product-type.application";
+		};
+		D22642E63017CE5A0089F994 /* CallDirectoryHandler */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D22642EF3017CE5A0089F994 /* Build configuration list for PBXNativeTarget "CallDirectoryHandler" */;
+			buildPhases = (
+				D22642E33017CE5A0089F994 /* Sources */,
+				D22642E43017CE5A0089F994 /* Frameworks */,
+				D22642E53017CE5A0089F994 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D22642E83017CE5A0089F994 /* CallDirectoryHandler */,
+			);
+			name = CallDirectoryHandler;
+			packageProductDependencies = (
+			);
+			productName = CallDirectoryHandler;
+			productReference = D22642E73017CE5A0089F994 /* CallDirectoryHandler.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -94,6 +171,9 @@
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					D22642643017CA9D0089F994 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					D22642E63017CE5A0089F994 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
@@ -113,12 +193,20 @@
 			projectRoot = "";
 			targets = (
 				D22642643017CA9D0089F994 /* CallAppTest */,
+				D22642E63017CE5A0089F994 /* CallDirectoryHandler */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		D22642633017CA9D0089F994 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D22642E53017CE5A0089F994 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -135,7 +223,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D22642E33017CE5A0089F994 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D22642ED3017CE5A0089F994 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D22642E63017CE5A0089F994 /* CallDirectoryHandler */;
+			targetProxy = D22642EC3017CE5A0089F994 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		D22642793017CA9F0089F994 /* Debug */ = {
@@ -321,6 +424,65 @@
 			};
 			name = Release;
 		};
+		D22642F03017CE5A0089F994 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NLUV9RK3H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CallDirectoryHandler/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CallDirectoryHandler;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.EvgenyiF.CallAppTest.CallDirectoryHandler;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D22642F13017CE5A0089F994 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CODE_SIGN_ENTITLEMENTS = CallDirectoryHandler/CallDirectoryHandlerRelease.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4NLUV9RK3H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CallDirectoryHandler/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CallDirectoryHandler;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.EvgenyiF.CallAppTest.CallDirectoryHandler;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -338,6 +500,15 @@
 			buildConfigurations = (
 				D22642793017CA9F0089F994 /* Debug */,
 				D226427A3017CA9F0089F994 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D22642EF3017CE5A0089F994 /* Build configuration list for PBXNativeTarget "CallDirectoryHandler" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D22642F03017CE5A0089F994 /* Debug */,
+				D22642F13017CE5A0089F994 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
