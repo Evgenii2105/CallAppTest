@@ -14,7 +14,7 @@ class CallDirectoryHandler: CXCallDirectoryProvider {
         context.delegate = self
         print("beginRequest вызван")
         
-        let identificationNumbers: [CXCallDirectoryPhoneNumber] = [79181376141, 79696602233, 79212998151].sorted()
+        let identificationNumbers: [CXCallDirectoryPhoneNumber] = [79181376141, 79696602233, 79212998151, 79126291858].sorted()
         
         for number in identificationNumbers {
             context.addBlockingEntry(withNextSequentialPhoneNumber: number)
